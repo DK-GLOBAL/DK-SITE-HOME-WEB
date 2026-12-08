@@ -1,6 +1,7 @@
-# DK Global Tech: main website (dkglobaltech.co.ke)
+# DK POS Systems: pos.dkglobaltech.co.ke
 
-One page that lists all your POS systems. Deploy it as its own Vercel project and attach `dkglobaltech.co.ke` and `www.dkglobaltech.co.ke` to it.
+One page that lists all your POS systems. Deploy as its own Vercel project and attach `pos.dkglobaltech.co.ke` to it.
+Your main company site stays on Bolt (https://dkglobaltech.bolt.host). When the main domain is connected to it, change the "Main site" link in `index.html` to https://dkglobaltech.co.ke
 
 ## Add another POS to the list
-Open `index.html`, find the comment "ADD ANOTHER SYSTEM", copy the block, paste it above the comment, and change the name, the address and the description. Commit; Vercel redeploys by itself.
+Open `index.html`, find the comment "ADD ANOTHER SYSTEM", copy the block, paste it above the comment, change the name, address and description. Commit; Vercel redeploys by itself.
